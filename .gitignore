@@ -1,0 +1,14 @@
+# Spring Boot build output
+backend/target/
+
+# Flutter and Dart generated files
+mobile/.dart_tool/
+mobile/build/
+mobile/.flutter-plugins
+mobile/.flutter-plugins-dependencies
+mobile/.packages
+
+# Editor and operating-system files
+.DS_Store
+.idea/
+.vscode/
